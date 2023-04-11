@@ -10,17 +10,14 @@ Este documento descreve os detalhes sobre as características do software Hambur
 ## 2.2 Instrução do problema
 | o problema seria | a dificuldade |
 |-----|-----|
-|**que afeta**|
-|**cujo impacto é**|
-|**e uma boa solução seria**|
+|**gerenciamento dos pedidos**|ah uma alta demanda de pedidos e a atendente não está dando conta
+|**controle dos gastos**| o dono                                       
 ## 2.3 Instrução de posição do produto
 | Para | o corpo docente e responsáveis |
 |------|-----|
 |**que**|
 |**o(a)**|
 |**que**|
-|**diferente do**|
-|**nosso produto**|
 # 3 Descrições da parte interessada e do usuário
 ## 3.1 Resumo da parte interessada
 | Nome | Descrição | Responsabilidade |
@@ -28,3 +25,10 @@ Este documento descreve os detalhes sobre as características do software Hambur
 |**Equipe de desenvolvimento**|
 |**Equipe de Gestão de Projeto**|
 |**Clientes**|hfhdghfhdgdfgdfgdfgdfgdfgdfg|dfsdsdfsdfsdfsdfsdf
+## 3.2 Principais necessidades da parte interessada 
+| Necessidade | Prioridade | Interesses | Solução atual | Solução proposta |
+|-----|-----|-----|-----|-----|
+|||
+|||
+# 4 Visão geral do produto
+## 4.1 Perspectiva do Produto
