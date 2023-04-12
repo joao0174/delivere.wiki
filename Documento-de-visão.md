@@ -12,8 +12,8 @@ Apesar da disponibilidade de ferramentas digitais, os estabelecimentos de Delive
 | o problema seria | a dificuldade no gerenciamento de pedidos |
 |-----|-----|
 |**que afeta**|o dono e clientes
-|**cujo impacto é**|ter os pedidos
-|**e uma boa solução seria**|ter um aplicativo que                                        
+|**cujo impacto é**|ter os pedidos duplicados ou o esquecimento de anotar um pedido
+|**e uma boa solução seria**|ter um aplicativo que gerenciasse os pedidos feitos                                         
 ## 2.3 Instrução de posição do produto
 | Para | dono e clientes |
 |------|-----|
@@ -36,4 +36,5 @@ Apesar da disponibilidade de ferramentas digitais, os estabelecimentos de Delive
 |||||
 # 4 Visão geral do produto
 ## 4.1 Perspectiva do Produto
+O sistema irá melhorar a forma de como é feito os pedidos
 
