@@ -32,3 +32,4 @@ Este documento descreve os detalhes sobre as características do software Hambur
 |||
 # 4 Visão geral do produto
 ## 4.1 Perspectiva do Produto
+Apesar da disponibilidade de ferramentas digitais, os estabelecimentos de Delivery ainda possuem uma grande dificuldade para gerenciar
