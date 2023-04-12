@@ -11,7 +11,7 @@ Apesar da disponibilidade de ferramentas digitais, os estabelecimentos de Delive
 ## 2.2 Instrução do problema
 | o problema seria | a dificuldade no gerenciamento de pedidos |
 |-----|-----|
-|**que afeta**|o dono e clientes
+|**que afeta**| dono e clientes
 |**cujo impacto é**|ter os pedidos duplicados ou o esquecimento de anotar um pedido
 |**e uma boa solução seria**|ter um aplicativo que gerenciasse os pedidos feitos                                         
 ## 2.3 Instrução de posição do produto
@@ -26,15 +26,15 @@ Apesar da disponibilidade de ferramentas digitais, os estabelecimentos de Delive
 ## 3.1 Resumo da parte interessada
 | Nome | Descrição | Responsabilidade |
 |-----|-----|-----|
-|**Equipe de desenvolvimento**|Estudantes do curso de Angical da disciplina de APS|desenvolver uma documentação para a aplicação
-|**Equipe da Hamburgueria**|Dono e atendente|
-|**Clientes**|Clientes da hamburgueria de Angical|dar um feedback das entregas dos pedidos
+|**Equipe de desenvolvimento**|Estudantes do curso de Angical da disciplina de APS|Desenvolver uma documentação para a aplicação
+|**Equipe da Hamburgueria**|Dono e atendente|Gerir o desenvolvimento do produto identificando o problema e apontando caminhos e soluções.
+|**Clientes**|Clientes da hamburgueria de Angical|Dar um feedback das entregas dos pedidos
 ## 3.2 Principais necessidades da parte interessada 
 | Necessidade | Prioridade | Interesses | Solução atual | Solução proposta |
 |-----|-----|-----|-----|-----|
-|||||
-|||||
+| Gerir o controle de gastos |Alta| Manter o controle da entrada e saída dos gastos feitos |A atendente anota manualmente tudo que entra e sai |O aplicativo deve fornecer para o dono o total de gasto e lucro|
+| Gerir o controle de pedidos | Média | Informar sobre a realização dos pedidos feitos|A atendente anota manualmente os pedidos no papel|O aplicativo deve anotar todos os pedidos e ter o status pra dizer se o pedido chegou ou não|
 # 4 Visão geral do produto
 ## 4.1 Perspectiva do Produto
-O sistema irá melhorar a forma de como é feito os pedidos
+O sistema irá melhorar a forma de como é feito um pedido e vai oferecer um melhor controle no gerenciamento. Os clientes terão uma área para poder realizar seus pedidos de forma rápida e fácil. Cada cliente através do aplicativo de Delivery poderá realizar pedidos e ver os itens do cardápio e o valor de cada item.
 
