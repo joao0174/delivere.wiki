@@ -10,4 +10,5 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 ## 2.2 Descrições de Casos de Uso
 # Visão Lógica
 ## 3.1Classe
-![image](https://github.com/joao0174/delivere/assets/127891601/5d33b9a7-1c95-4c06-b81d-2e114f420a34)
+![image](https://github.com/joao0174/delivere/assets/127891601/6165fb79-e94b-4915-a322-671300e3935a)
+
