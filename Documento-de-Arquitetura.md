@@ -6,9 +6,9 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 # 2. Visão dos Casos de Uso
 ![image](https://github.com/joao0174/delivere/assets/127891601/cebae6ae-0e3e-45be-b382-6a7c26eac941)
 
-## 2.1 Atores de Casos de Uso
 ## 2.2 Descrições de Casos de Uso
 # Visão Lógica
 ## 3.1Classe
-![image](https://github.com/joao0174/delivere/assets/127891601/6165fb79-e94b-4915-a322-671300e3935a)
+![image](https://github.com/joao0174/delivere/assets/127891601/6e596375-3017-4cda-9cb6-48d0a17aacb0)
+
 
